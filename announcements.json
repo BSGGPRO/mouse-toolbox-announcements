@@ -63,15 +63,33 @@
       }
     ],
     "description": "请输入随软件提供的卡密完成激活。\n激活成功后本机会自动记住，无需重复输入。\n如遗失卡密，可在闲鱼小店 BEAUSOLEIL 联系店主。",
-    "enabled": true,
+    "enabled": false,
     "placeholder": "MT-XXXX-XXXX-XXXX-XXXX",
-    "required": true,
+    "required": false,
     "shop_text": "闲鱼小店：BEAUSOLEIL",
     "subtitle": "鼠标检测工具箱 v9.8",
     "success_message": "激活成功，感谢支持正版！",
     "title": "卡密激活"
   },
   "announcements": [
+    {
+      "body": "欢迎使用本软件，有问题闲鱼联系。\n闲鱼小店：BEAUSOLEIL",
+      "buttons": [
+        {
+          "action": "close",
+          "label": "我知道了",
+          "style": "primary"
+        }
+      ],
+      "dismissible": true,
+      "fullscreen": false,
+      "id": "welcome-20270101",
+      "level": "info",
+      "pinned": false,
+      "published": true,
+      "repeat_on_launch": false,
+      "title": "欢迎使用鼠标检测工具箱"
+    },
     {
       "body": "欢迎使用鼠标检测工具箱 v9.8。\n\n本次更新：\n• 新增「关于」页面，可查看软件介绍与闲鱼小店 BEAUSOLEIL\n• 新增云端公告 / 强制公告 / 卡密激活弹窗\n• 远程配置走 Gitee + GitHub 双通道，自动切换并支持离线缓存\n• 新增资源加密、完整性校验与防篡改保护\n\n检测数据只在本机处理，不会上传。",
       "buttons": [
@@ -86,7 +104,7 @@
       "id": "v98-launch",
       "level": "info",
       "pinned": false,
-      "published": true,
+      "published": false,
       "repeat_on_launch": false,
       "title": "鼠标检测工具箱 v9.8 已上线"
     },
@@ -105,6 +123,6 @@
   ],
   "enabled": true,
   "schema": 1,
-  "signature": "0f0aa701bdaf19fb9c8fd886bae68da005fc1ac077d0e29f9e8804f17f02120b69d88e0fd2cf8b1dcbd26c30d5e12ec68b5ee4225f12fecdfe3eeb0a671bd901",
-  "updated_at": "2027-01-01T17:30:00+08:00"
+  "signature": "42760bf8b21c70658ac4e299b4cca62d99d7338b169b21ef333b7bb2e495e825e4a1edfb0d10d9baf7afa10640e52fd64cf041a2c375e4a32a080146fd207d03",
+  "updated_at": "2027-01-01T17:36:51+08:00"
 }
