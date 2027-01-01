@@ -87,7 +87,7 @@
       "level": "info",
       "pinned": false,
       "published": true,
-      "repeat_on_launch": false,
+      "repeat_on_launch": true,
       "title": "欢迎使用鼠标检测工具箱"
     },
     {
@@ -123,6 +123,6 @@
   ],
   "enabled": true,
   "schema": 1,
-  "signature": "42760bf8b21c70658ac4e299b4cca62d99d7338b169b21ef333b7bb2e495e825e4a1edfb0d10d9baf7afa10640e52fd64cf041a2c375e4a32a080146fd207d03",
-  "updated_at": "2027-01-01T17:36:51+08:00"
+  "signature": "7f383b542f6633088f2d05518748e3fc1d2e617a60b3cf6bcc1f6cdf9c6c363278db5bdda120c8b92f43eff69887a1012bc9286e9dac8b388e64029f3116ac07",
+  "updated_at": "2027-01-01T17:45:10+08:00"
 }
