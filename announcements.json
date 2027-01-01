@@ -73,7 +73,7 @@
   },
   "announcements": [
     {
-      "body": "欢迎使用本软件，有问题闲鱼联系。\n闲鱼小店：BEAUSOLEIL",
+      "body": "欢迎使用鼠标检测工具箱。按以下步骤即可开始检测：\n\n1. 在左侧设备列表中，点击选择要检测的鼠标；\n2. 选中后，点击顶部工具栏的「真透对比」；\n3. 按窗口中的提示逐步完成检测，查看对比结果即可。\n\n检测数据仅在本机处理，不会上传。\n使用中如有问题，欢迎通过闲鱼小店联系：BEAUSOLEIL",
       "buttons": [
         {
           "action": "close",
@@ -88,7 +88,7 @@
       "pinned": false,
       "published": true,
       "repeat_on_launch": true,
-      "title": "欢迎使用鼠标检测工具箱"
+      "title": "使用说明"
     },
     {
       "body": "欢迎使用鼠标检测工具箱 v9.8。\n\n本次更新：\n• 新增「关于」页面，可查看软件介绍与闲鱼小店 BEAUSOLEIL\n• 优化界面体验与设备识别\n\n检测数据只在本机处理，不会上传。",
@@ -123,6 +123,6 @@
   ],
   "enabled": true,
   "schema": 1,
-  "signature": "3962b6d5cbbd2f19e12b5d2968169f1c38048b32e9c43f0bb360ffc145ac916e46f525fb161a261c525ab7b26dfb8570e830298f0ed8a7f704a634fd19af8405",
-  "updated_at": "2027-01-01T17:55:21+08:00"
+  "signature": "263ca3437f6b8b168878419382ebabb2465e6200b633841b4e780ee0f9126a3295286c7e03768767e8741226fdedd300e76018ebbb5f1ce4ce6a30a69349cf0b",
+  "updated_at": "2027-01-01T18:21:05+08:00"
 }
